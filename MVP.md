@@ -14,33 +14,34 @@ Woof, a Yelp clone, is a web application that allows users to find and review do
 * Adequate and appropriate seeds to demonstrate the feature
 * Mike G
 
-## 3. Yelp API (10/12/18) (2 days)
+## 3. Yelp API (10/20/18) (2 days)
 
 * Users can browse dog information, photos, and reviews
 * Logged in users can add photos, share or save 
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+* Tyler
 
-## 4. Reviews & Ratings (CRUD) (10/14/18) (2 days)
+## 4. Reviews & Ratings (CRUD) (10/22/18) (2 days)
 
 * Users can search businesses based on name, category and location
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## 5. Map (10/16/18) (2 days)
+## 5. Map (10/24/18) (2 days)
 
 * Google Map on each business and business search page, showing locations of all featured businesses via the Google Maps API
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## 6. User Profile (10/18/18) (2 days)
+## 6. User Profile (10/26/18) (2 days)
 
 * Users can browse their saved food items
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## 7. Production README (10/18/18) (1 day)
+## 7. Production README (10/28/18) (1 day)
