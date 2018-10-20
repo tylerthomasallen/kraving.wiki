@@ -29,6 +29,7 @@ Woof, a Yelp clone, is a web application that allows users to find and review do
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+* Tim
 
 ## 5. Map (10/24/18) (2 days)
 
@@ -36,6 +37,7 @@ Woof, a Yelp clone, is a web application that allows users to find and review do
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+* Stephen
 
 ## 6. User Profile (10/26/18) (2 days)
 
