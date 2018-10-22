@@ -1,6 +1,6 @@
 # MVP List
 
-Woof, a Yelp clone, is a web application that allows users to find and review dogs. 
+Kraving is a web application that allows users to find and review their favorite food items at restaurants. 
 
 ## 1. Hosting on Heroku (10/19/18) (1 day)
 
